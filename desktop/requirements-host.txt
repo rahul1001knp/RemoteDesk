@@ -1,0 +1,4 @@
+Pillow>=10
+mss>=9
+pystray>=0.19
+cryptography>=42

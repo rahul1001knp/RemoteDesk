@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 108dp adaptive-icon foreground: a laptop screen with a pointer -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M32,36h44a3,3 0 0,1 3,3v28a3,3 0 0,1 -3,3h-44a3,3 0 0,1 -3,-3v-28a3,3 0 0,1 3,-3z" />
+    <path android:fillColor="#DBEAFE" android:pathData="M33,40h42v26h-42z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M24,72h60v3a2,2 0 0,1 -2,2h-56a2,2 0 0,1 -2,-2z" />
+    <path android:fillColor="#1E3A8A" android:strokeColor="#FFFFFF" android:strokeWidth="1"
+        android:pathData="M50,45l0,15l4,-3.5l2.8,6l2.4,-1.1l-2.8,-5.9l5.3,0z" />
+</vector>
